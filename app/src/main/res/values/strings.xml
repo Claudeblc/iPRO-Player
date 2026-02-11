@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">iPRO² Player</string>
+    <string name="app_description">Votre lecteur IPTV universel</string>
+    
+    <string name="menu_xtream">Connexion Xtream</string>
+    <string name="menu_xtream_desc">Identifiants Xtream Codes</string>
+    <string name="menu_m3u">Playlist M3U</string>
+    <string name="menu_m3u_desc">Importer par URL</string>
+    <string name="menu_settings">Paramètres</string>
+    <string name="menu_settings_desc">Configuration</string>
+    
+    <string name="xtream_title">Connexion Xtream Codes</string>
+    <string name="hint_server">http://exemple.com:8080</string>
+    <string name="hint_username">Nom d\'utilisateur</string>
+    <string name="hint_password">Mot de passe</string>
+    <string name="btn_connect">Se connecter</string>
+    <string name="btn_saved_accounts">Comptes enregistrés</string>
+    
+    <string name="m3u_title">Charger une playlist M3U</string>
+    <string name="hint_m3u_url">http://exemple.com/playlist.m3u</string>
+    <string name="btn_load">Charger</string>
+    <string name="btn_saved_playlists">Playlists enregistrées</string>
+    
+    <string name="tab_live">Live TV</string>
+    <string name="tab_vod">Films</string>
+    <string name="tab_series">Séries</string>
+    <string name="search_hint">Rechercher...</string>
+    <string name="btn_disconnect">Déconnexion</string>
+    
+    <string name="loading">Chargement...</string>
+    <string name="error_network">Erreur réseau</string>
+    <string name="error_invalid_credentials">Identifiants incorrects</string>
+    <string name="error_server_unreachable">Serveur inaccessible</string>
+    <string name="btn_retry">Réessayer</string>
+    
+    <string name="player_controls_hint">▲▼ Zapper | OK Info | BACK Quitter</string>
+</resources>

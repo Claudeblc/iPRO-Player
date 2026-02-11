@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark theme colors matching Tizen app -->
+    <color name="bg_primary">#05080f</color>
+    <color name="bg_secondary">#0a0f1c</color>
+    <color name="bg_card">#0d1628</color>
+    <color name="bg_card_hover">#132038</color>
+    
+    <color name="border">#182640</color>
+    <color name="border_focus">#2a4a7a</color>
+    
+    <color name="blue_primary">#1e7fd0</color>
+    <color name="blue_secondary">#2b9aed</color>
+    <color name="blue_glow">#401e7fd0</color>
+    
+    <color name="cyan">#4fc3f7</color>
+    
+    <color name="text_primary">#e4eaf5</color>
+    <color name="text_secondary">#7e91ad</color>
+    <color name="text_tertiary">#3e5270</color>
+    
+    <color name="green">#2ecc71</color>
+    <color name="red">#e74c3c</color>
+    <color name="orange">#f39c12</color>
+    <color name="yellow">#f1c40f</color>
+    
+    <color name="white">#ffffff</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+</resources>

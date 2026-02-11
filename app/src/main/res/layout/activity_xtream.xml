@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient">
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_gradient_radial" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="48dp">
+
+        <!-- Logo -->
+        <ImageView
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:src="@drawable/ic_logo"
+            android:layout_marginBottom="32dp" />
+
+        <!-- Login Box -->
+        <LinearLayout
+            android:layout_width="420dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_card"
+            android:padding="32dp">
+
+            <TextView
+                style="@style/TextTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/xtream_title"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginBottom="24dp" />
+
+            <!-- Server -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Serveur"
+                android:textColor="@color/text_tertiary"
+                android:textSize="12sp"
+                android:textAllCaps="true"
+                android:layout_marginBottom="6dp" />
+
+            <EditText
+                android:id="@+id/input_server"
+                style="@style/InputField"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:hint="@string/hint_server"
+                android:inputType="textUri"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Username -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Identifiant"
+                android:textColor="@color/text_tertiary"
+                android:textSize="12sp"
+                android:textAllCaps="true"
+                android:layout_marginBottom="6dp" />
+
+            <EditText
+                android:id="@+id/input_username"
+                style="@style/InputField"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:hint="@string/hint_username"
+                android:inputType="text"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Password -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Mot de passe"
+                android:textColor="@color/text_tertiary"
+                android:textSize="12sp"
+                android:textAllCaps="true"
+                android:layout_marginBottom="6dp" />
+
+            <EditText
+                android:id="@+id/input_password"
+                style="@style/InputField"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:hint="@string/hint_password"
+                android:inputType="textPassword"
+                android:layout_marginBottom="24dp" />
+
+            <!-- Buttons -->
+            <Button
+                android:id="@+id/btn_connect"
+                style="@style/ButtonPrimary"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="@string/btn_connect"
+                android:layout_marginBottom="10dp" />
+
+            <Button
+                android:id="@+id/btn_saved"
+                style="@style/ButtonGhost"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="@string/btn_saved_accounts" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</FrameLayout>

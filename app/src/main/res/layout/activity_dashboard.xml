@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg_primary">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="14dp"
+        android:background="@color/bg_secondary">
+
+        <ImageView
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:src="@drawable/ic_logo_small"
+            android:layout_marginEnd="8dp" />
+
+        <!-- Tabs -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/tab_live"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="@string/tab_live"
+                android:textColor="@color/white"
+                android:background="@drawable/bg_tab_active"
+                android:paddingStart="22dp"
+                android:paddingEnd="22dp"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:focusable="true"
+                android:layout_marginEnd="4dp" />
+
+            <Button
+                android:id="@+id/tab_vod"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="@string/tab_vod"
+                android:textColor="@color/text_secondary"
+                android:background="@drawable/bg_tab_inactive"
+                android:paddingStart="22dp"
+                android:paddingEnd="22dp"
+                android:textSize="14sp"
+                android:focusable="true"
+                android:layout_marginEnd="4dp" />
+
+            <Button
+                android:id="@+id/tab_series"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="@string/tab_series"
+                android:textColor="@color/text_secondary"
+                android:background="@drawable/bg_tab_inactive"
+                android:paddingStart="22dp"
+                android:paddingEnd="22dp"
+                android:textSize="14sp"
+                android:focusable="true" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <!-- Search -->
+        <EditText
+            android:id="@+id/search_input"
+            android:layout_width="200dp"
+            android:layout_height="40dp"
+            android:hint="@string/search_hint"
+            android:textColor="@color/text_primary"
+            android:textColorHint="@color/text_tertiary"
+            android:background="@drawable/bg_search"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:textSize="14sp"
+            android:focusable="true"
+            android:layout_marginEnd="12dp" />
+
+        <!-- Disconnect -->
+        <ImageButton
+            android:id="@+id/btn_disconnect"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:src="@drawable/ic_logout"
+            android:background="@drawable/bg_button_icon"
+            android:tint="@color/text_secondary"
+            android:focusable="true" />
+
+    </LinearLayout>
+
+    <!-- Categories -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp"
+        android:background="@color/bg_primary"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:id="@+id/categories_container"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:text="Tout"
+                android:textColor="@color/white"
+                android:background="@drawable/bg_pill_active"
+                android:paddingStart="18dp"
+                android:paddingEnd="18dp"
+                android:textSize="13sp"
+                android:focusable="true"
+                android:layout_marginEnd="6dp" />
+
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <!-- Content -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/content_recycler"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="16dp"
+            android:clipToPadding="false" />
+
+        <!-- Loading -->
+        <ProgressBar
+            android:id="@+id/loading"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_gravity="center"
+            android:indeterminateTint="@color/blue_primary"
+            android:visibility="gone" />
+
+        <!-- Empty -->
+        <TextView
+            android:id="@+id/empty_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="Aucun contenu"
+            android:textColor="@color/text_secondary"
+            android:textSize="16sp"
+            android:visibility="gone" />
+
+    </FrameLayout>
+
+</LinearLayout>
